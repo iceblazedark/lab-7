@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 7 & Exercise Dashboard</title>
+</head>
+<body>
+
+<div class="container">
+    <h2>Lab 7: Session Management, File Upload & MVC</h2>
+    <h3>Student Subject Management System (Exercise)</h3>
+    <hr>
+    <p>Welcome! Please select a starting point to test the system endpoints:</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 25%;">Target Step</th>
+                <th style="width: 55%;">Description / Feature Scope</th>
+                <th style="width: 20%; text-align: center;">Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Step 1: Registration</strong></td>
+                <td>
+                    Validates user inputs, creates student accounts, and securely handles profile picture uploads to the server environment.
+                </td>
+                <td style="text-align: center;">
+                    <a href="register.html" class="btn-link">Test Register</a>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Step 2: Login & System Dashboard</strong></td>
+                <td>
+                    Authenticates credentials, generates HTTPSession contexts, and renders the protected student landing page.
+                </td>
+                <td style="text-align: center;">
+                    <a href="login.html" class="btn-link">Test Login</a>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Step 3: Subject Management (CRUD)</strong></td>
+                <td>
+                    Interacts with <code>SubjectServlet</code> via MVC pattern. 
+                    <small style="color: #dc3545;">*Note: Automatically redirects to login view if no valid session token exists.</small>
+                </td>
+                <td style="text-align: center;">
+                    <a href="SubjectServlet?action=view" class="btn-link" style="background-color: #198754;">Test CRUD</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
